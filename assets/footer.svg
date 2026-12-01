@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" role="img" aria-label="ofekfanian.com">
-<defs><linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#f0561d" stop-opacity="0"/><stop offset=".5" stop-color="#f0561d"/><stop offset="1" stop-color="#f0561d" stop-opacity="0"/></linearGradient></defs>
+<defs><linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#3b82f6" stop-opacity="0"/><stop offset=".5" stop-color="#3b82f6"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></linearGradient></defs>
 <style>
  .w1{animation:wv 9s ease-in-out infinite}.w2{animation:wv 12s ease-in-out infinite reverse;opacity:.45}
  @keyframes wv{0%,100%{transform:translateX(0)}50%{transform:translateX(-250px)}}
@@ -8,5 +8,5 @@
 <path class="w1" d="M-300 60 C -175 20, -75 100, 50 60 S 300 20, 425 60 S 675 100, 800 60 S 1050 20, 1175 60 S 1425 100, 1550 60" fill="none" stroke="url(#w)" stroke-width="1.5"/>
 <path class="w2" d="M-300 60 C -175 95, -75 25, 50 60 S 300 95, 425 60 S 675 25, 800 60 S 1050 95, 1175 60 S 1425 25, 1550 60" fill="none" stroke="url(#w)" stroke-width="1"/>
 <rect x="420" y="44" width="160" height="32" rx="16" fill="#09090b" stroke="#3f3f46"/>
-<text x="500" y="65" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#ff8a5c">ofekfanian.com</text>
+<text x="500" y="65" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#60a5fa">ofekfanian.com</text>
 </svg>

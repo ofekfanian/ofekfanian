@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 112" width="1000" height="112" role="img" aria-label="Selected Work">
-<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#f0561d"/><stop offset=".35" stop-color="#3f3f46"/><stop offset="1" stop-color="#3f3f46" stop-opacity="0"/></linearGradient></defs>
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset=".35" stop-color="#3f3f46"/><stop offset="1" stop-color="#3f3f46" stop-opacity="0"/></linearGradient></defs>
 <style>
  .a{opacity:0;animation:a .9s cubic-bezier(.2,.7,.2,1) forwards}.b{animation-delay:.2s}.c{animation-delay:.4s}
  @keyframes a{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}
@@ -7,7 +7,7 @@
  @keyframes d{to{stroke-dashoffset:0}}
  .t{fill:#18181b}
 </style>
-<text class="a" x="2" y="30" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#f0561d" letter-spacing="2">03</text>
+<text class="a" x="2" y="30" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#3b82f6" letter-spacing="2">03</text>
 <text class="a b t" x="0" y="80" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="-.8">Selected Work</text>
 <text class="a c" x="1000" y="80" text-anchor="end" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" fill="#71717a">featured projects</text>
 <line class="ln" x1="0" y1="104" x2="1000" y2="104" stroke="url(#l)" stroke-width="1.5"/>
