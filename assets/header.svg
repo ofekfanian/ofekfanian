@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-label="Ofek Fanian, AI Software Engineer">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0b0e"/><stop offset="1" stop-color="#050506"/></linearGradient>
+  <radialGradient id="o1"><stop offset="0" stop-color="#f0561d" stop-opacity=".55"/><stop offset="1" stop-color="#f0561d" stop-opacity="0"/></radialGradient>
+  <radialGradient id="o2"><stop offset="0" stop-color="#ffb38f" stop-opacity=".22"/><stop offset="1" stop-color="#ffb38f" stop-opacity="0"/></radialGradient>
+  <linearGradient id="name" gradientUnits="userSpaceOnUse" x1="-400" y1="0" x2="0" y2="0">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#ffffff"/><stop offset=".5" stop-color="#ff8a5c"/><stop offset=".55" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff"/>
+    <animate attributeName="x1" values="-400;900" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="0;1300" dur="6s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="rule" x1="0" x2="1"><stop offset="0" stop-color="#f0561d"/><stop offset="1" stop-color="#f0561d" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+  <linearGradient id="gridfade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset=".6" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity=".3"/></linearGradient>
+  <mask id="gm"><rect width="1000" height="360" fill="url(#gridfade)"/></mask>
+  <clipPath id="card"><rect width="1000" height="360" rx="20"/></clipPath>
+  <linearGradient id="tb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0561d" stop-opacity=".7"/><stop offset=".4" stop-color="#26262c"/><stop offset="1" stop-color="#26262c"/></linearGradient>
+</defs>
+<style>
+  .orb1{animation:drift1 14s ease-in-out infinite}
+  .orb2{animation:drift2 18s ease-in-out infinite}
+  @keyframes drift1{0%,100%{transform:translate(0,0)}50%{transform:translate(120px,40px)}}
+  @keyframes drift2{0%,100%{transform:translate(0,0)}50%{transform:translate(-160px,-30px)}}
+  .up{opacity:0;animation:up 1s cubic-bezier(.2,.7,.2,1) forwards}
+  .d1{animation-delay:.1s}.d2{animation-delay:.35s}.d3{animation-delay:.6s}.d4{animation-delay:.85s}.d5{animation-delay:1.1s}
+  @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+  .rule{stroke-dasharray:260;stroke-dashoffset:260;animation:draw 1.4s .7s cubic-bezier(.6,0,.2,1) forwards}
+  @keyframes draw{to{stroke-dashoffset:0}}
+  .k{opacity:0;animation:kw 9s infinite}
+  .k2{animation-delay:3s}.k3{animation-delay:6s}
+  @keyframes kw{0%{opacity:0;transform:translateY(8px)}5%,28%{opacity:1;transform:translateY(0)}33%,100%{opacity:0;transform:translateY(-8px)}}
+  .cur{animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .pulse{animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  .c0{animation:c0 16.0s infinite}@keyframes c0{0%,3.75%{transform:translateX(0);animation-timing-function:steps(8,end)}6.00%,94%{transform:translateX(77px)}97%,100%{transform:translateX(0)}}.c1{animation:c1 16.0s infinite}@keyframes c1{0%,8.81%{transform:translateX(0);animation-timing-function:steps(1,end)}10.38%,94%{transform:translateX(296px)}97%,100%{transform:translateX(0)}}.c2{animation:c2 16.0s infinite}@keyframes c2{0%,11.94%{transform:translateX(0);animation-timing-function:steps(15,end)}16.16%,94%{transform:translateX(136px)}97%,100%{transform:translateX(0)}}.c3{animation:c3 16.0s infinite}@keyframes c3{0%,18.97%{transform:translateX(0);animation-timing-function:steps(1,end)}20.53%,94%{transform:translateX(304px)}97%,100%{transform:translateX(0)}}.c4{animation:c4 16.0s infinite}@keyframes c4{0%,22.09%{transform:translateX(0);animation-timing-function:steps(21,end)}28.00%,94%{transform:translateX(186px)}97%,100%{transform:translateX(0)}}.c5{animation:c5 16.0s infinite}@keyframes c5{0%,30.81%{transform:translateX(0);animation-timing-function:steps(1,end)}32.38%,94%{transform:translateX(136px)}97%,100%{transform:translateX(0)}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1000" height="360" fill="url(#bg)"/>
+  <rect width="1000" height="360" fill="url(#grid)" mask="url(#gm)"/>
+  <circle class="orb1" cx="180" cy="40" r="260" fill="url(#o1)"/>
+  <circle class="orb2" cx="860" cy="330" r="300" fill="url(#o2)"/>
+</g>
+<rect x=".5" y=".5" width="999" height="359" rx="20" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+
+<g font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif">
+  <g class="up d1"><circle class="pulse" cx="66" cy="96" r="4" fill="#f0561d"/>
+  <text x="80" y="101" font-size="13" font-weight="600" letter-spacing="3.5" fill="#ff8a5c">AI SOFTWARE ENGINEER</text></g>
+  <text class="up d2" x="60" y="172" font-size="66" font-weight="700" letter-spacing="-2" fill="url(#name)">Ofek Fanian</text>
+  <text class="up d3" x="62" y="212" font-size="19" fill="#a1a1aa">Backend<tspan fill="#f0561d">  /  </tspan>Data &amp; ML<tspan fill="#f0561d">  /  </tspan>Mobile</text>
+  <line class="rule" x1="62" y1="240" x2="322" y2="240" stroke="url(#rule)" stroke-width="2"/>
+  <g class="up d4" font-size="15">
+    <text x="62" y="278" fill="#71717a">Building</text>
+    <text class="k k1" x="132" y="278" fill="#f4f4f5" font-weight="600">LLM-powered products, end to end</text>
+    <text class="k k2" x="132" y="278" fill="#f4f4f5" font-weight="600">async services with FastAPI &amp; PostgreSQL</text>
+    <text class="k k3" x="132" y="278" fill="#f4f4f5" font-weight="600">native iOS and Android apps</text>
+  </g>
+</g>
+
+<g class="up d5">
+  <rect x="590" y="70" width="360" height="230" rx="14" fill="#121216" stroke="url(#tb)"/>
+  <circle cx="610" cy="90" r="5" fill="#3f3f46"/><circle cx="628" cy="90" r="5" fill="#3f3f46"/><circle cx="646" cy="90" r="5" fill="#f0561d"/>
+  <text x="770.0" y="94" text-anchor="middle" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#52525b">~/ofek</text>
+  <line x1="590" y1="108" x2="950" y2="108" stroke="#26262c"/>
+  <text x="612" y="134" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14"><tspan fill="#f0561d">$ </tspan><tspan fill="#f4f4f5">whoami</tspan></text><rect class="c0" x="610" y="119" width="77.2" height="21" fill="#121216"/><text x="612" y="160" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14"><tspan fill="#a1a1aa">Ofek Fanian / AI Software Engineer</tspan></text><rect class="c1" x="610" y="145" width="295.6" height="21" fill="#121216"/><text x="612" y="186" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14"><tspan fill="#f0561d">$ </tspan><tspan fill="#f4f4f5">cat stack.txt</tspan></text><rect class="c2" x="610" y="171" width="136.0" height="21" fill="#121216"/><text x="612" y="212" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14"><tspan fill="#a1a1aa">python  fastapi  swift  kotlin  sql</tspan></text><rect class="c3" x="610" y="197" width="304.0" height="21" fill="#121216"/><text x="612" y="238" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14"><tspan fill="#f0561d">$ </tspan><tspan fill="#f4f4f5">open ofekfanian.com</tspan></text><rect class="c4" x="610" y="223" width="186.4" height="21" fill="#121216"/><text x="612" y="264" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14"><tspan fill="#ff8a5c">portfolio ready</tspan></text><rect class="c5" x="610" y="249" width="136.0" height="21" fill="#121216"/>
+  <rect class="cur" x="742" y="251" width="8" height="16" fill="#f0561d"/>
+</g>
+</svg>

@@ -1,82 +1,55 @@
 <a href="https://ofekfanian.com">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:09090b,60:1c1c22,100:f0561d&text=Ofek%20Fanian&fontColor=ffffff&fontSize=52&fontAlignY=36&desc=AI%20Software%20Engineer%20%20%7C%20%20Backend%20%C2%B7%20Data%20%26%20ML%20%C2%B7%20Mobile&descAlignY=58&descSize=17" alt="Ofek Fanian, AI Software Engineer" />
+  <img width="100%" src="assets/header.svg" alt="Ofek Fanian, AI Software Engineer. Backend, Data and ML, Mobile." />
 </a>
 
 <p align="center">
-  <a href="https://ofekfanian.com"><img src="https://img.shields.io/badge/Portfolio-ofekfanian.com-f0561d?style=for-the-badge&labelColor=09090b" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/ofek-fanian"><img src="https://img.shields.io/badge/LinkedIn-ofek--fanian-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=09090b" alt="LinkedIn" /></a>
-  <a href="mailto:ofekfanian689@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_me-f0561d?style=for-the-badge&logo=gmail&logoColor=white&labelColor=09090b" alt="Email" /></a>
+  <a href="https://ofekfanian.com"><img height="48" src="assets/btn-portfolio.svg" alt="Portfolio: ofekfanian.com" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/ofek-fanian"><img height="48" src="assets/btn-linkedin.svg" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:ofekfanian689@gmail.com"><img height="48" src="assets/btn-email.svg" alt="Email" /></a>
 </p>
 
-## About
+<br/>
 
-AI-focused software engineer who builds intelligent products end to end, from the database and backend to the mobile app.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-1-dark.svg" />
+  <img width="100%" src="assets/section-1-light.svg" alt="About" />
+</picture>
 
-- **AI integration:** LLM, speech and computer-vision features, structured data extraction, and agentic development with Claude Code
-- **Backend:** asynchronous, event-driven services with FastAPI, REST and WebSocket APIs, and normalized PostgreSQL schemas
-- **Mobile:** native iOS (Swift, SwiftUI) and Android (Kotlin) apps backed by Firebase
-- **Education:** B.Sc. Computer Science, Afeka College of Engineering (3rd year)
+AI-focused software engineer who builds intelligent products end to end, from the database and backend to the mobile app. I work hands-on with LLM, speech and computer-vision integration, build asynchronous services with FastAPI and PostgreSQL, and ship native iOS and Android apps. B.Sc. Computer Science student at Afeka College, open to AI, backend, data and mobile engineering roles.
 
-Open to AI, backend, data and mobile engineering roles.
+<img width="100%" src="assets/highlights.svg" alt="End-to-end development; LLM, speech and vision; async backends; B.Sc. Computer Science" />
 
-## Technologies
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-2-dark.svg" />
+  <img width="100%" src="assets/section-2-light.svg" alt="Stack" />
+</picture>
+
+<img width="100%" src="assets/stack.svg" alt="Python, TypeScript, Kotlin, Swift, Java, C#, C, SQL, FastAPI, Node.js, PostgreSQL, Claude API, scikit-learn, SwiftUI, React, Firebase, Docker and more" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/section-3-dark.svg" />
+  <img width="100%" src="assets/section-3-light.svg" alt="Selected Work" />
+</picture>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,kotlin,java,swift,c,cs,fastapi,nodejs,postgres&perline=10&theme=dark" alt="Core technologies" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,firebase,supabase,docker,linux,githubactions,androidstudio,unity&perline=10&theme=dark" alt="Frameworks and tooling" />
+  <a href="https://github.com/ofekfanian/SpotOn"><img width="49%" src="assets/card-1.svg" alt="SpotOn" /></a>
+  <a href="https://github.com/ofekfanian/phishguard"><img width="49%" src="assets/card-2.svg" alt="PhishGuard" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ofekfanian/Mingler"><img width="49%" src="assets/card-3.svg" alt="Mingler" /></a>
+  <a href="https://github.com/ofekfanian/Hunter"><img width="49%" src="assets/card-4.svg" alt="Hunter" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ofekfanian/bank-heist"><img width="49%" src="assets/card-5.svg" alt="Bank Heist" /></a>
+  <a href="https://github.com/ofekfanian/SpamClassifier"><img width="49%" src="assets/card-6.svg" alt="Spam Classifier" /></a>
 </p>
 
-| | |
-|---|---|
-| **Languages** | Python, TypeScript, JavaScript, Kotlin, Java, Swift, C, C#, SQL |
-| **Backend** | FastAPI, Node.js, Express, SQLAlchemy, PostgreSQL, MySQL, REST, WebSockets |
-| **AI / ML** | LLM APIs (Claude, Gemini), scikit-learn, pandas, NumPy, Apple Vision, Speech Recognition |
-| **Mobile & Web** | SwiftUI, UIKit, Android SDK, Jetpack, React, Next.js, Tailwind CSS |
-| **Cloud & Tooling** | Firebase, Supabase, Docker, Linux, GitHub Actions, Jenkins, Git, Unity |
-
-## Selected Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ofekfanian/SpotOn">SpotOn</a></h3>
-      <sub>Swift · SwiftUI · LLM · Speech · Vision · Firebase</sub><br/><br/>
-      AI-powered iOS English-learning app for Hebrew speakers, with LLM tutors, speech-to-text validation, Vision services and gamified word banks.
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ofekfanian/phishguard">PhishGuard</a></h3>
-      <sub>Python · FastAPI · asyncio · SQLAlchemy · pytest</sub><br/><br/>
-      Real-time detection of phishing domains impersonating brands, built on a live stream of Certificate Transparency logs.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ofekfanian/Mingler">Mingler</a></h3>
-      <sub>Swift · iOS</sub><br/><br/>
-      A temporary social network for a single event. Guests check in, see everyone in the room in real time, and connect.
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ofekfanian/Hunter">Hunter</a></h3>
-      <sub>Kotlin · Android · Firebase</sub><br/><br/>
-      CRM app for junior developers to manage their job search: applications, interview stages and follow-ups.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ofekfanian/bank-heist">Bank Heist</a></h3>
-      <sub>Unity (URP) · C#</sub><br/><br/>
-      Third-person heist game with three playable roles, an AI-controlled squad and drivable getaway vehicles.
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ofekfanian/SpamClassifier">Spam Classifier</a></h3>
-      <sub>Python · scikit-learn</sub><br/><br/>
-      SMS spam detection using Bag-of-Words features and a Naive Bayes classifier, reaching about 98% accuracy.
-    </td>
-  </tr>
-</table>
-
 <p align="center">
-  <a href="https://ofekfanian.com"><b>View the full portfolio with screenshots at ofekfanian.com</b></a>
+  <a href="https://ofekfanian.com"><b>Explore the full portfolio at ofekfanian.com &rarr;</b></a>
 </p>
 
 <details>
@@ -98,5 +71,5 @@ Open to AI, backend, data and mobile engineering roles.
 </details>
 
 <a href="https://ofekfanian.com">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:f0561d,40:1c1c22,100:09090b" alt="" />
+  <img width="100%" src="assets/footer.svg" alt="ofekfanian.com" />
 </a>

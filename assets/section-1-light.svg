@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 96" width="1000" height="96" role="img" aria-label="About">
+<defs><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#f0561d"/><stop offset=".35" stop-color="#3f3f46"/><stop offset="1" stop-color="#3f3f46" stop-opacity="0"/></linearGradient></defs>
+<style>
+ .a{opacity:0;animation:a .9s cubic-bezier(.2,.7,.2,1) forwards}.b{animation-delay:.2s}.c{animation-delay:.4s}
+ @keyframes a{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}
+ .ln{stroke-dasharray:1000;stroke-dashoffset:1000;animation:d 1.8s .3s cubic-bezier(.6,0,.2,1) forwards}
+ @keyframes d{to{stroke-dashoffset:0}}
+ .t{fill:#18181b}
+</style>
+<text class="a" x="2" y="30" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#f0561d" letter-spacing="2">01</text>
+<text class="a b t" x="0" y="66" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="-.8">About</text>
+<text class="a c" x="1000" y="66" text-anchor="end" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="14" fill="#71717a">who I am</text>
+<line class="ln" x1="0" y1="88" x2="1000" y2="88" stroke="url(#l)" stroke-width="1.5"/>
+</svg>
