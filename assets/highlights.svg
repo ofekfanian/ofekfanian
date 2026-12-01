@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" width="1000" height="150" role="img" aria-label="Highlights">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="Highlights">
 <defs><linearGradient id="sweep" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="0">
 <stop offset="0" stop-color="#f0561d" stop-opacity="0"/><stop offset=".5" stop-color="#f0561d"/><stop offset="1" stop-color="#f0561d" stop-opacity="0"/>
 <animate attributeName="x1" values="-300;1000" dur="5s" repeatCount="indefinite"/><animate attributeName="x2" values="0;1300" dur="5s" repeatCount="indefinite"/></linearGradient></defs>
 <style>.tile{opacity:0;animation:u .9s cubic-bezier(.2,.7,.2,1) forwards}@keyframes u{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}</style>
 <g class="tile" style="animation-delay:0.00s">
-  <rect x="0.5" y=".5" width="234" height="149" rx="14" fill="#121216" stroke="#26262c"/>
-  <rect x="0.5" y=".5" width="234" height="149" rx="14" fill="none" stroke="url(#sweep)" stroke-width="1.2"/>
-  <text x="22" y="38" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#f0561d">01</text>
-  <text x="22" y="92" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#f4f4f5">End-to-end</text>
-  <text x="22" y="118" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#a1a1aa">database, backend, mobile</text>
+  <rect x="0.5" y="0.5" width="489" height="149" rx="16" fill="#121216" stroke="#26262c"/>
+  <rect x="0.5" y="0.5" width="489" height="149" rx="16" fill="none" stroke="url(#sweep)" stroke-width="1.4"/>
+  <text x="30" y="42" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#f0561d" letter-spacing="1.5">01</text>
+  <text x="30" y="92" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="-.5" fill="#f4f4f5">End-to-end</text>
+  <text x="30" y="124" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#a1a1aa">database, backend, mobile</text>
 </g><g class="tile" style="animation-delay:0.15s">
-  <rect x="255.5" y=".5" width="234" height="149" rx="14" fill="#121216" stroke="#26262c"/>
-  <rect x="255.5" y=".5" width="234" height="149" rx="14" fill="none" stroke="url(#sweep)" stroke-width="1.2"/>
-  <text x="277" y="38" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#f0561d">02</text>
-  <text x="277" y="92" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#f4f4f5">LLM, Speech, Vision</text>
-  <text x="277" y="118" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#a1a1aa">AI features in real products</text>
+  <rect x="510.5" y="0.5" width="489" height="149" rx="16" fill="#121216" stroke="#26262c"/>
+  <rect x="510.5" y="0.5" width="489" height="149" rx="16" fill="none" stroke="url(#sweep)" stroke-width="1.4"/>
+  <text x="540" y="42" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#f0561d" letter-spacing="1.5">02</text>
+  <text x="540" y="92" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="-.5" fill="#f4f4f5">LLM, Speech, Vision</text>
+  <text x="540" y="124" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#a1a1aa">AI features in real products</text>
 </g><g class="tile" style="animation-delay:0.30s">
-  <rect x="510.5" y=".5" width="234" height="149" rx="14" fill="#121216" stroke="#26262c"/>
-  <rect x="510.5" y=".5" width="234" height="149" rx="14" fill="none" stroke="url(#sweep)" stroke-width="1.2"/>
-  <text x="532" y="38" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#f0561d">03</text>
-  <text x="532" y="92" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#f4f4f5">Async backends</text>
-  <text x="532" y="118" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#a1a1aa">FastAPI, REST, WebSockets</text>
+  <rect x="0.5" y="170.5" width="489" height="149" rx="16" fill="#121216" stroke="#26262c"/>
+  <rect x="0.5" y="170.5" width="489" height="149" rx="16" fill="none" stroke="url(#sweep)" stroke-width="1.4"/>
+  <text x="30" y="212" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#f0561d" letter-spacing="1.5">03</text>
+  <text x="30" y="262" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="-.5" fill="#f4f4f5">Async backends</text>
+  <text x="30" y="294" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#a1a1aa">FastAPI, REST, WebSockets</text>
 </g><g class="tile" style="animation-delay:0.45s">
-  <rect x="765.5" y=".5" width="234" height="149" rx="14" fill="#121216" stroke="#26262c"/>
-  <rect x="765.5" y=".5" width="234" height="149" rx="14" fill="none" stroke="url(#sweep)" stroke-width="1.2"/>
-  <text x="787" y="38" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#f0561d">04</text>
-  <text x="787" y="92" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="21" font-weight="700" fill="#f4f4f5">B.Sc. CS</text>
-  <text x="787" y="118" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="13.5" fill="#a1a1aa">Afeka College, 3rd year</text>
+  <rect x="510.5" y="170.5" width="489" height="149" rx="16" fill="#121216" stroke="#26262c"/>
+  <rect x="510.5" y="170.5" width="489" height="149" rx="16" fill="none" stroke="url(#sweep)" stroke-width="1.4"/>
+  <text x="540" y="212" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" fill="#f0561d" letter-spacing="1.5">04</text>
+  <text x="540" y="262" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="31" font-weight="700" letter-spacing="-.5" fill="#f4f4f5">B.Sc. CS</text>
+  <text x="540" y="294" font-family="'Inter','Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="19" fill="#a1a1aa">Afeka College, 3rd year</text>
 </g>
 </svg>

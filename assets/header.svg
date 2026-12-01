@@ -46,13 +46,13 @@
   <g class="up d1"><circle class="pulse" cx="66" cy="96" r="4" fill="#f0561d"/>
   <text x="80" y="101" font-size="13" font-weight="600" letter-spacing="3.5" fill="#ff8a5c">AI SOFTWARE ENGINEER</text></g>
   <text class="up d2" x="60" y="172" font-size="66" font-weight="700" letter-spacing="-2" fill="url(#name)">Ofek Fanian</text>
-  <text class="up d3" x="62" y="212" font-size="19" fill="#a1a1aa">Backend<tspan fill="#f0561d">  /  </tspan>Data &amp; ML<tspan fill="#f0561d">  /  </tspan>Mobile</text>
+  <text class="up d3" x="62" y="212" font-size="22" fill="#a1a1aa">Backend<tspan fill="#f0561d">  /  </tspan>Data &amp; ML<tspan fill="#f0561d">  /  </tspan>Mobile</text>
   <line class="rule" x1="62" y1="240" x2="322" y2="240" stroke="url(#rule)" stroke-width="2"/>
-  <g class="up d4" font-size="15">
+  <g class="up d4" font-size="17">
     <text x="62" y="278" fill="#71717a">Building</text>
-    <text class="k k1" x="132" y="278" fill="#f4f4f5" font-weight="600">LLM-powered products, end to end</text>
-    <text class="k k2" x="132" y="278" fill="#f4f4f5" font-weight="600">async services with FastAPI &amp; PostgreSQL</text>
-    <text class="k k3" x="132" y="278" fill="#f4f4f5" font-weight="600">native iOS and Android apps</text>
+    <text class="k k1" x="140" y="278" fill="#f4f4f5" font-weight="600">LLM-powered products, end to end</text>
+    <text class="k k2" x="140" y="278" fill="#f4f4f5" font-weight="600">async services with FastAPI &amp; PostgreSQL</text>
+    <text class="k k3" x="140" y="278" fill="#f4f4f5" font-weight="600">native iOS and Android apps</text>
   </g>
 </g>
 
